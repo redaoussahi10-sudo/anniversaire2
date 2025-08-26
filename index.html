@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Birthday Yosra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#100e17;
+      --bg-soft:#151323;
+      --red:#ff3b5c;
+      --red-dark:#d91b3b;
+      --white:#ffffff;
+      --muted:#dcd7f8;
+      --shadow: 0 20px 60px rgba(0,0,0,.45);
+      --radius: 22px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background: var(--bg);
+      color: var(--muted);
+      font-family:"Inter", system-ui, sans-serif;
+      display:grid;
+      place-items:center;
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:fixed; inset:0; z-index:-2; opacity:.18;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><defs><symbol id='h' viewBox='0 0 32 32'><path fill='%23ff3b5c' d='M16 28c-6.5-5.7-13-10.7-13-17.2C3 7.4 6.4 4 10.8 4c2.2 0 4.4 1 5.8 2.7C18 5 20.2 4 22.4 4 26.8 4 30 7.4 30 10.8 30 17.3 22.5 22.3 16 28z'/></symbol></defs><use href='%23h' x='6'  y='8'  opacity='0.9'/><use href='%23h' x='64' y='0'  opacity='0.7'/><use href='%23h' x='90' y='38' opacity='0.8'/><use href='%23h' x='18' y='58' opacity='0.85'/><use href='%23h' x='70' y='76' opacity='0.75'/><use href='%23h' x='36' y='96' opacity='0.9'/></svg>");
+      background-size: 180px 180px;
+      background-repeat: repeat;
+    }
+
+    body::after{
+      content:""; position:fixed; inset:-10%; z-index:-1; pointer-events:none;
+      background: radial-gradient(70% 60% at 50% 40%, rgba(255,59,92,.15), transparent 60%),
+                  radial-gradient(40% 30% at 10% 10%, rgba(255,59,92,.12), transparent 60%),
+                  radial-gradient(40% 30% at 90% 15%, rgba(255,59,92,.12), transparent 60%);
+      filter: blur(12px);
+    }
+
+    .banner{
+      position:fixed; top:24px; left:50%; transform:translateX(-50%);
+      padding:10px 20px; border-radius:999px; border:1px solid rgba(255,255,255,.12);
+      background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.04));
+      backdrop-filter: blur(6px);
+      color:var(--white); text-align:center; box-shadow: var(--shadow);
+      display:flex; gap:.6rem; align-items:center; letter-spacing:.5px;
+      font-weight:600;
+    }
+    .banner .heart{font-size:14px; color:#fff;}
+    .banner .title{font-family:"Great Vibes", cursive; font-size:28px; font-weight:400;}
+
+    .wrap{width:min(920px, 92vw); padding:120px 20px 80px; display:grid; place-items:center;}
+
+    .card{
+      width:min(720px, 100%);
+      background: linear-gradient(180deg, var(--bg-soft), #1a1830);
+      border:1px solid rgba(255,255,255,.10);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: clamp(22px, 5vw, 44px);
+      position:relative;
+      overflow:hidden;
+      color:var(--muted);
+    }
+
+    .card::before{
+      content:""; position:absolute; inset:auto -30% -30% auto; width:260px; height:260px; rotate:35deg; opacity:.12;
+      background: repeating-linear-gradient(45deg, var(--red), var(--red) 12px, var(--red-dark) 12px, var(--red-dark) 24px);
+      border-radius: 32px;
+    }
+
+    .heading{
+      display:flex; align-items:center; gap:12px; margin-bottom:10px; color:var(--white);
+    }
+    .heading .emoji-heart{ font-size:24px; }
+
+    h1{
+      margin:0; font-size: clamp(32px, 5vw, 48px); line-height:1.05; color:var(--white);
+      font-family:"Great Vibes", cursive; font-weight:400;
+    }
+
+    p{ line-height:1.8; font-size: clamp(16px, 2.4vw, 18px); margin:14px 0; }
+    .signature{ margin-top:24px; font-weight:600; color:#fff; }
+
+    .quote{
+      margin:18px 0 8px; padding:14px 16px; border-left:4px solid var(--red);
+      background: rgba(255,59,92,.06); border-radius: 8px;
+    }
+
+    .footer-note{
+      margin-top: 22px; font-size: 14px; opacity:.9;
+    }
+
+    .ornaments{
+      position:absolute; top:-16px; right:14px; display:flex; gap:10px; opacity:.9;
+    }
+    .ornaments .white-heart{
+      width:28px; height:28px; display:grid; place-items:center; border-radius:50%;
+      background: #ffffff; color:var(--red-dark); font-size:16px; font-weight:800;
+      box-shadow: 0 8px 20px rgba(255,255,255,.25);
+    }
+
+    @media (max-height:700px){ .wrap{ padding-top:90px; } }
+  </style>
+</head>
+<body>
+  <div class="banner" aria-label="Birthday banner">
+    <span class="title">happy birthday yosra</span>
+    <span class="heart" aria-hidden="true">♡</span>
+  </div>
+
+  <main class="wrap">
+    <article class="card" role="article" aria-label="Birthday card for Yosra">
+      <div class="ornaments"><div class="white-heart">♥</div></div>
+
+      <div class="heading">
+        <div class="emoji-heart" aria-hidden="true">❤️</div>
+        <h1>Even from afar, you are close to my heart</h1>
+      </div>
+
+      <p>
+        Yosra, distance may keep us apart in miles, but never in spirit. Every sunrise I see makes me think of you, and every star at night feels like a small bridge connecting our worlds.
+      </p>
+      <p>
+        I miss your laughter, your presence, and the warmth you bring to my days. Yet, knowing that we share the same sky brings me comfort and hope.
+      </p>
+
+      <div class="quote">
+        <p style="margin:0;">
+          No matter how far, my love travels to you every moment — stronger than the oceans, higher than the skies.
+        </p>
+      </div>
+
+      <p>
+        I’m working hard every single day to build the future we dream about — one where distance is just a memory and our days begin and end side by side. Every effort I make is for us, for our life together, and for the happiness I want to give you.
+      </p>
+
+      <p>
+        Until we meet again, know that my heart beats for you, and every beat whispers your name. You are my greatest gift, my dream, and my forever.
+      </p>
+
+      <p class="signature">With all my love,<br> — always yours</p>
+
+      <p class="footer-note">P.S. The distance is temporary, but my love is forever. ✨</p>
+    </article>
+  </main>
+</body>
+</html>
